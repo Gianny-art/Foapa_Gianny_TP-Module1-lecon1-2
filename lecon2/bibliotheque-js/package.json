@@ -1,0 +1,10 @@
+{
+  "name": "bibliotheque-js",
+  "version": "1.0.0",
+  "description": "Mini-bibliotheque ISTILE : module de donnees en JavaScript moderne",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "verify": "node verification.js"
+  }
+}

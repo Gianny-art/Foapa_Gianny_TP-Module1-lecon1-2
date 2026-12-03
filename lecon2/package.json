@@ -1,0 +1,9 @@
+{
+  "name": "lecon2-javascript-moderne",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node bibliotheque-js/index.js",
+    "verify": "node bibliotheque-js/verification.js"
+  }
+}
